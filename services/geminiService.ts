@@ -2,7 +2,7 @@
 import { GoogleGenAI, Modality } from "@google/genai";
 import { ArabicVoice } from "../types";
 
-const API_KEY = process.env.API_KEY || "";
+const API_KEY = import.meta.env.VITE_GEMINI_API_KEY || "";
 
 /**
  * Generates natural Arabic speech from text specifically in Modern Standard Arabic (Fusha).
